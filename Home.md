@@ -1,8 +1,13 @@
 ## Welcome to the TheTavernDataBase wiki!
+
+### Select a language:
+
+* English
+* Português - BR
+
 ## Bem-vindo ao TheTavernDataBase wiki!
 
-Select a language: 
-Selecione um idioma:
+### Selecione um idioma:
 
-English
-Português - BR
+* English
+* Português - BR
